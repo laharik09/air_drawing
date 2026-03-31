@@ -11,17 +11,23 @@ Multiple color selection options
 Clear screen functionality
 User-friendly interface
 No physical drawing device required
+
+
 🛠️ Technologies Used
 Python
 OpenCV – For image processing
 MediaPipe – For hand tracking
 NumPy – For numerical operations
+
+
 📂 Project Structure
 Air-Drawing/
 │
 ├── air_drawing.py        # Main Python program
 ├── requirements.txt      # Required libraries
 └── README.md             # Project documentation
+
+
 ⚙️ Installation
 Step 1: Install Python
 
@@ -33,8 +39,6 @@ Run the following command:
 
 pip install opencv-python mediapipe numpy
 
-Or use:
-
 pip install -r requirements.txt
 ▶️ How to Run the Project
 Open VS Code
@@ -43,6 +47,8 @@ Run the Python file:
 python air_drawing.py
 The webcam will open
 Use your finger to draw in the air
+
+
 🖐️ Controls
 Index Finger Up → Draw
 Two Fingers Up → Select Color
