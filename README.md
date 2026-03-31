@@ -1,4 +1,5 @@
 ✨ Air Drawing using Python and OpenCV
+
 📌 Project Description
 
 Air Drawing is a computer vision-based application that allows users to draw in the air using hand gestures without touching a physical surface.
@@ -20,38 +21,3 @@ MediaPipe – For hand tracking
 NumPy – For numerical operations
 
 
-📂 Project Structure
-Air-Drawing/
-│
-├── air_drawing.py        # Main Python program
-├── requirements.txt      # Required libraries
-└── README.md             # Project documentation
-
-
-⚙️ Installation
-Step 1: Install Python
-
-Download and install Python (version 3.8 or higher).
-
-Step 2: Install Required Libraries
-
-Run the following command:
-
-pip install opencv-python mediapipe numpy
-
-pip install -r requirements.txt
-▶️ How to Run the Project
-Open VS Code
-Open the project folder
-Run the Python file:
-python air_drawing.py
-The webcam will open
-Use your finger to draw in the air
-
-
-🖐️ Controls
-Index Finger Up → Draw
-Two Fingers Up → Select Color
-Palm Gesture → Clear Screen
-Press 'Q' → Exit Program
-Press 'c' -> Clear Screen
